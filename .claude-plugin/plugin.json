@@ -1,0 +1,10 @@
+{
+  "name": "rickclips-style-cpp",
+  "version": "2.0.0",
+  "description": "Shorts de histórias absurdas e reais com personagem 2D em mundo 3D, feitos em C++ no seu computador: motor, elenco, cenários, câmera, legenda, música e duas histórias prontas.",
+  "author": { "name": "LABS" },
+  "homepage": "https://github.com/99phx/RickClips-Style-CPP",
+  "repository": "https://github.com/99phx/RickClips-Style-CPP",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["video", "shorts", "animation", "cpp", "storytelling"]
+}
